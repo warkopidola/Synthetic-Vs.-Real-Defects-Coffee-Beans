@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Agreement Between Synthetic and Real Defects in Few-Shot Anomaly Detection on Green Coffee Beans"
+type: software
+authors:
+  - given-names: "Hazel Raihan"
+    family-names: "Gamisyah"
+    affiliation: "Department of Statistics, Sepuluh Nopember Institute of Technology"
+  - given-names: "Prasetyo"
+    family-names: "Nurhadi"
+    affiliation: "Department of Statistics, Sepuluh Nopember Institute of Technology"
+  - given-names: "Farrel Argya"
+    family-names: "Raharjo"
+    affiliation: "Department of Statistics, Sepuluh Nopember Institute of Technology"
+  - given-names: "Dendy Raffi Nur Achmad"
+    family-names: "Dariswan"
+    affiliation: "Department of Statistics, Sepuluh Nopember Institute of Technology"
+repository-code: "https://github.com/warkopidola/Synthetic-Vs.-Real-Defects-Coffee-Beans"
